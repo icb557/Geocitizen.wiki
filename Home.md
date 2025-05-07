@@ -1,4 +1,4 @@
-# 🌍 Geocitizen Project Wiki
+# 🌍 Geocitizen Project
 
 ## 📋 Table of Contents
 - [Project Overview](#project-overview)
